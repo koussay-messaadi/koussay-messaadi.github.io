@@ -1253,3 +1253,179 @@ dialog::backdrop {
     width: 100%;
   }
 }
+
+/* AI-First additions: Model Card + Bench Tabs + LLM Router */
+.meta-private {
+  color: var(--ink-muted);
+  font-weight: 500;
+}
+
+.model-card {
+  border: 1px solid var(--rule-strong);
+  background-color: var(--surface);
+  padding: 1.35rem;
+}
+
+.mc-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 1px solid var(--rule);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  color: var(--signal);
+  font-weight: 600;
+}
+
+.mc-name {
+  margin: 0.8rem 0 1rem;
+  font-family: var(--font-mono);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.mc-grid {
+  margin: 0;
+  border-top: 1px solid var(--rule);
+}
+
+.mc-grid > div {
+  display: grid;
+  grid-template-columns: 112px 1fr;
+  gap: 0.75rem;
+  padding-block: 0.55rem;
+  border-bottom: 1px solid var(--rule);
+  align-items: baseline;
+}
+
+.mc-grid > div:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.mc-grid dt {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  color: var(--ink-muted);
+}
+
+.mc-grid dd {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  line-height: 1.45;
+  color: var(--ink);
+}
+
+.bench-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--rule-strong);
+}
+
+.tab-btn {
+  padding: 0.65rem 1.15rem;
+  border: 1px solid transparent;
+  border-bottom: 0;
+  background: transparent;
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  margin-bottom: -1px;
+  transition: color 0.12s ease, background-color 0.12s ease;
+}
+
+.tab-btn:hover {
+  color: var(--ink);
+}
+
+.tab-btn[aria-selected="true"] {
+  background-color: var(--surface);
+  color: var(--signal);
+  border-color: var(--rule-strong);
+  border-bottom: 1px solid var(--surface);
+  font-weight: 600;
+}
+
+.bench-input {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--rule-strong);
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+}
+
+.bench-input:focus-visible {
+  outline: 2px solid var(--signal);
+  outline-offset: 2px;
+}
+
+.preset-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.preset-btn {
+  padding: 0.3rem 0.6rem;
+  border: 1px solid var(--rule);
+  background-color: var(--paper);
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  cursor: pointer;
+  transition: border-color 0.12s ease, color 0.12s ease;
+}
+
+.preset-btn:hover {
+  border-color: var(--signal);
+  color: var(--ink);
+}
+
+.key-preview {
+  cursor: default;
+  overflow: hidden;
+}
+
+.key-preview small {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 22ch;
+}
+
+.readout-three {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.serial-log-tall {
+  max-height: 225px;
+}
+
+@media (max-width: 720px) {
+  .mc-grid > div {
+    grid-template-columns: 1fr;
+    gap: 0.15rem;
+  }
+  .readout-three {
+    grid-template-columns: 1fr;
+  }
+  .tab-btn {
+    width: 100%;
+    text-align: left;
+  }
+}

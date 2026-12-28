@@ -46,47 +46,59 @@
   const I18N = {
     fr: {
       skip_link: "Aller au contenu principal",
-      nav_work: "Projets",
-      nav_bench: "Banc",
+      nav_work: "Projets IA",
+      nav_bench: "Banc IA",
       nav_logbook: "Parcours",
       nav_contact: "Contact",
-      dossier_avail: "RECHERCHE PFE · FÉV–JUIN 2027",
-      hero_eyebrow: "MOHAMED KOUSSAY BEN MESSADI — DOSSIER D’INGÉNIEUR",
-      h1_a: "Je conçois de petites machines qui",
-      h1_em: "voient, écoutent,",
-      h1_b: "et tiennent même sans Wi-Fi.",
-      hero_lead: "Élève ingénieur en 5e année Télécoms à ESPRIT (option IoSys, major en 4e année). J’optimise des modèles de vision sur Raspberry Pi, je câble des capteurs ESP32 en MQTT, et j’encadre des LLM par des règles déterministes.",
+      dossier_avail: "RECHERCHE PFE IA · FÉV–JUIN 2027",
+      hero_eyebrow: "MOHAMED KOUSSAY BEN MESSADI — IA APPLIQUÉE & SYSTÈMES",
+      h1_a: "J’entraîne des modèles qui",
+      h1_em: "voient, raisonnent,",
+      h1_b: "et restent rapides sous contraintes réelles.",
+      hero_lead: "Élève ingénieur en 5e année à ESPRIT (major en 4e année, option IoSys). Je fine-tune des LLM bilingues en QLoRA, j’orchestre des agents vocaux sous LangGraph, je quantifie des modèles de vision en INT8 et j’encadre l’inférence par des garde-fous déterministes.",
       cta_email: "Envoyer un mail ↗",
-      cta_bench: "Tester le banc de sécurité ↓",
-      work_title: "Travaux choisis",
-      work_note: "2 études de cas · 4 entrées d’archive",
+      cta_bench: "Tester le banc IA ↓",
+      work_title: "Travaux IA choisis",
+      work_note: "3 études de cas · 4 entrées d’archive",
       lbl_problem: "Problème",
       lbl_approach: "Choix",
       lbl_reality: "Mesuré",
-      va_problem: "Une canne blanche repère les trottoirs au sol, pas une camionnette garée ni un obstacle à hauteur de buste. Faire tourner YOLO en continu sur un Raspberry Pi 4 sature le CPU à ~70 % et vide la batterie.",
-      va_approach: "Un capteur laser VL53L0X (I²C) joue le rôle de « réveil matériel » : l’inférence YOLO INT8 (OpenVINO) ne démarre qu’en dessous de 1,2 m. Les alertes partent en direct vers Android via WebSocket local sur le hotspot du téléphone, même hors ligne.",
-      va_reality: "90,5 % mAP@0.5 (70,6 % mAP@0.5-95) sur 28 classes piétons après 96 epochs (8 265 images) · ~85 % de charge CPU en moins · ~2,5 s de latence vocale (Whisper local → LangGraph 15 outils → gTTS).",
-      spec_toggle: "Voir le découpage spatial & la courbe PR",
-      va_extra: "L’image (640 px) est divisée en trois tiers : Gauche (<213 px), Centre (213–426 px), Droite (>426 px). Les alertes utilisent QUEUE_FLUSH sous Android pour couper immédiatement toute parole secondaire.",
+      va_problem: "Un LLM seul peut halluciner des consignes de guidage, et YOLO FP32 en continu sature le CPU d’une carte embarquée à ~70 %. Une personne malvoyante a besoin d’outils fiables et d’alertes locales immédiates.",
+      va_approach: "Agent d’état LangGraph à 15 outils (Groq Llama 3.3 70B, Whisper local, VLM scène/OCR, Maps, gTTS) derrière FastAPI WebSocket. Couplé à YOLOv8 Nano quantifié INT8 (OpenVINO) déclenché par capteur laser VL53L0X sous 1,2 m.",
+      va_reality: "90,5 % mAP@0.5 (70,6 % mAP@0.5-95, 88,5 % rappel) sur 8 265 images / 28 classes après 96 epochs · ~85 % de charge CPU économisée · ~2,5 s de latence vocale bout-en-bout.",
+      spec_toggle: "Voir le dataset & la courbe PR",
+      va_extra: "Dataset fusionné et dédupliqué (6 725 train / 1 540 val, dont 6 000 images WOTR mappées vers 28 classes) avec mosaic, HSV jitter, flip et random erasing. Image découpée en tiers Gauche/Centre/Droite (213 / 426 px sur 640 px).",
       fig01_cap: "Entraînement 96 epochs (pertes box/cls/dfl, P/R, mAP50 = 0,905). Cliquer pour agrandir.",
-      sg_problem: "Un faux positif caméra ne doit jamais brûler une culture ni faire tourner une pompe à sec. La plupart des démos étudiantes relient directement l’IA au relais sans garde-fou.",
-      sg_approach: "Séparation nette entre matériel temps réel (ESP32 C++ : DHT22, sol, HC-SR04, relais) et vision/supervision (Raspberry Pi 4 : Flask, SQLite, Mosquitto MQTT). Avec 1 photo toutes les 10 min, ONNX Runtime suffit sans calibration INT8.",
-      sg_reality: "Neuf règles (SEC1–SEC9) gardent la pompe calcium : confiance BER ≥ 75 %, durée max 60 s, 3 doses/24 h, cooldown 4 h, réservoir ≥ 20 %, double arrêt d’urgence et validation humaine optionnelle (SEC9).",
+      nc_problem: "Appeler une API généraliste sur chaque ticket support FR/AR est lent, coûteux à grande échelle et irrégulier en ton comme en arabe standard (MSA).",
+      nc_approach: "Fine-tuning de Mistral 7B Instruct en QLoRA (base 4-bit NF4 gelée + adaptateurs LoRA r=16 via bitsandbytes, peft et trl) sur 2–3 epochs pour éviter le surapprentissage. Servi par FastAPI + Pydantic + Docker sur Google Cloud Run avec normalisation Unicode et cache TTL.",
+      nc_reality: "15K+ paires FR/AR (Bitext Customer Support + FAQ internes anonymisées + augmentation synthétique contrôlée), PII retirées, dédupliquées et découpées 80/10/10 stratifiées. Réponses FAQ en cache en quelques ms (0 € GPU) ; logs JSON latence/tokens/coût sur Cloud Logging.",
+      spec_toggle_nc: "Voir la préparation des données & l’évaluation",
+      nc_extra: "La normalisation arabe unifie les variantes d’alef (أ / إ / آ → ا) et retire le tashkeel avant hachage et tokenisation. Sélection du checkpoint sur eval_loss/perplexité, ROUGE-L, exactitude d’intention et relecture humaine FR/AR.",
+      sg_problem: "Un modèle de vision exposé aux variations lumineuses d’une serre finit toujours par produire un faux positif. Relier une probabilité brute à une pompe chimique risque de brûler les plants.",
+      sg_approach: "Pipeline ONNX Runtime à double modèle : YOLOv8n détecte le BER sur fruits (4 classes) et un second modèle classe 10 maladies foliaires PlantVillage. Avec 1 scan toutes les 10 min, ONNX FP32 évite une calibration INT8 inutile.",
+      sg_reality: "Filtrage post-inférence par 9 règles déterministes (SEC1–SEC9) : seuil ≥ 75 %, durée max 60 s, 3 doses/24 h, cooldown 4 h, réservoir ≥ 20 %, arrêt d’urgence et validation humaine HITL (SEC9). Déployé sur RPi 4 + ESP32/MQTT.",
       spec_toggle_sg: "Voir les autres captures du tableau de bord",
-      sg_extra: "Un second modèle PlantVillage (10 maladies foliaires) émet des recommandations sans injection automatique. Mode simulateur inclus sans matériel.",
-      fig02_cap: "Tableau de bord local LAN (Flask + SQLite + Mosquitto sur RPi 4). Cliquer pour agrandir.",
-      ledger_title: "Index des archives (03–06)",
+      sg_extra: "Les maladies foliaires ne déclenchent aucune injection — elles émettent des recommandations de traitement. Simulateur inclus sans matériel.",
+      fig02_cap: "Tableau de bord de supervision post-inférence (Flask + SQLite + MQTT). Cliquer pour agrandir.",
+      ledger_title: "Index des archives (04–07)",
       filter_all: "Tous",
+      filter_ai: "IA & Agents",
+      filter_systems: "Full-Stack",
       filter_edge: "Edge & Mobile",
-      filter_ai: "IA & Data",
-      filter_systems: "Web",
-      l_erp: "Plateforme MERN à 6 rôles RBAC, moteur de bulletins tunisiens, présence rapide, suivi scolarité, chatbot parents IA et score de décrochage explicable.",
-      l_ecom: "Application e-commerce B2C livrée chez Hydra Net TN : API REST Laravel, frontend React/TypeScript, MySQL normalisé, JWT, tests Postman et Docker Compose.",
-      l_ware: "Microservice logistique d’affectation de trottinettes par agrégation géospatiale MongoDB ($geoNear), doc Swagger, rapports PDFKit et conseils OpenAI.",
-      l_pill: "App Android native de suivi de traitement : Kotlin MVVM, Room (5 entités), scan CameraX, rappels AlarmManager, alertes d’interactions et TTS.",
-      bench_title: "Banc de test — Logique SEC1–SEC9",
-      bench_note: "Portage direct navigateur de decision.py",
-      bench_desc: "Console interactive reproduisant le moteur de sécurité calcium du cas 02. Faites descendre le réservoir sous 20 %, enclenchez l’arrêt d’urgence ou activez SEC9 (validation humaine) avant de déclencher une détection BER.",
+      l_erp: "Chatbot parents IA et score explicable de risque de décrochage intégrés à une plateforme MERN à 6 rôles RBAC avec moteur de bulletins tunisiens.",
+      l_ware: "Recommandations de routage via OpenAI API couplées à l’agrégation géospatiale MongoDB ($geoNear), documentation Swagger et rapports PDFKit.",
+      l_ecom: "Plateforme e-commerce B2C livrée chez Hydra Net TN : API REST Laravel, frontend React/TypeScript, MySQL normalisé, JWT, tests Postman et Docker Compose.",
+      l_pill: "App Android native de suivi médical : Kotlin MVVM, Room (5 entités), scan CameraX, rappels AlarmManager, alertes d’interactions et TTS.",
+      bench_title: "Banc IA",
+      bench_note: "Démos interactives navigateur",
+      tab_llm: "Routeur Cache & Coût LLM (Cas 02)",
+      tab_vision: "Garde-fous Vision · SEC1–SEC9 (Cas 03)",
+      llm_intro: "Testez la normalisation FR/AR + cache TTL du cas 02 (NeoCorteX). Envoyez deux variantes de la même question pour voir un appel GPU coûteux devenir un cache HIT à ~5 ms et 0 $.",
+      llm_query_label: "REQUÊTE UTILISATEUR (FR / AR)",
+      llm_cache_toggle: "Activer lookup normalisé",
+      llm_send: "Envoyer /chat",
+      llm_clear: "Vider cache",
+      bench_desc: "Banc de test du garde-fou post-inférence calcium du cas 03. Descendez le réservoir sous 20 %, activez l’arrêt d’urgence ou SEC9 (validation humaine) avant une détection BER.",
       sim_conf_label: "Confiance BER (seuil ≥ 75 %)",
       sim_tank_label: "Niveau réservoir SEC4 (min 20 %)",
       sim_estop: "Arrêt d’urgence",
@@ -98,16 +110,16 @@
       sim_stat_cooldown: "COOLDOWN (SEC3)",
       logbook_title: "Journal de bord",
       exp_title: "Expériences",
-      exp_esprit: "Développement de VisionAid : déclenchement VL53L0X I²C (−85 % CPU), YOLOv8 INT8 OpenVINO (90,5 % mAP@0.5), agent vocal LangGraph (15 outils, Whisper local), app Android Kotlin en double WebSocket + MJPEG.",
       exp_neocortex: "Assistant support client bilingue FR/AR : fine-tuning QLoRA de Mistral 7B sur 15K+ paires (ETL stratifié, nettoyage, évaluation) et API FastAPI avec cache TTL, logs latence/coût, Docker et Google Cloud Run.",
+      exp_esprit: "Développement de VisionAid : agent vocal LangGraph (15 outils, Whisper local), YOLOv8 INT8 OpenVINO (90,5 % mAP@0.5), déclenchement VL53L0X I²C (−85 % CPU), app Android Kotlin en double WebSocket + MJPEG.",
       exp_hydra: "Livraison d’une plateforme e-commerce B2C : API REST Laravel, interface React + TypeScript, base MySQL normalisée, auth JWT, panier persistant, tests Postman et Docker Compose.",
       edu_title: "Formation & Outils",
-      edu_esprit: "Option IoT, IA & Systèmes Intelligents. Major de promotion en 4e année (2025–2026). Cycle préparatoire intégré (2022–2024).",
+      edu_esprit: "IA, IoT & Systèmes Intelligents. Major de promotion en 4e année (2025–2026). Cycle préparatoire intégré (2022–2024).",
       edu_bac: "Baccalauréat Sciences Mathématiques.",
       edu_certs: "Architecture 5G (NSA/SA, SBA, URLLC/eMBB/mMTC), TCP/IP, routage, commutation, VLAN et sécurité réseau.",
       contact_title: "Ligne directe",
       contact_note: "AR (Natif) · FR (C1) · EN (C1)",
-      contact_desc: "Je cherche un stage PFE de 4 à 6 mois dès février 2027, idéalement dans une équipe qui conçoit de vrais systèmes Edge AI, multi-agents ou embarqués qui vont au-delà du prototype.",
+      contact_desc: "Je cherche un stage PFE de 4 à 6 mois dès février 2027 en IA appliquée, systèmes LLM/multi-agents ou vision par ordinateur prêts pour la production.",
     },
     en: {},
   };
@@ -152,6 +164,20 @@
     });
   });
 
+  // Bench Tabs
+  const tabs = document.querySelectorAll('[role="tab"]');
+  const panels = document.querySelectorAll('[role="tabpanel"]');
+
+  tabs.forEach((tab) => {
+    tab.addEventListener("click", () => {
+      tabs.forEach((t) => t.setAttribute("aria-selected", String(t === tab)));
+      const targetId = tab.getAttribute("aria-controls");
+      panels.forEach((p) => {
+        p.hidden = p.id !== targetId;
+      });
+    });
+  });
+
   // Native <dialog> lightbox + closedby fallback
   const lightbox = document.getElementById("lightbox");
   const lightboxTitle = document.getElementById("lightbox-title");
@@ -175,7 +201,6 @@
     lightbox.addEventListener("close", () => {
       lightbox.returnValue = "";
     });
-
     if (!("closedBy" in HTMLDialogElement.prototype)) {
       const outside = (e, dialog) => {
         const r = dialog.getBoundingClientRect();
@@ -191,7 +216,147 @@
     }
   }
 
-  // SEC1-SEC9 Hardware Bench Simulator
+  // TAB 1: LLM Cache & Cost Router (Case 02 NeoCorteX)
+  const llmInput = document.getElementById("llm-query");
+  const llmCacheBox = document.getElementById("llm-cache-enabled");
+  const llmNormKey = document.getElementById("llm-norm-key");
+  const llmSend = document.getElementById("llm-send");
+  const llmClear = document.getElementById("llm-clear");
+  const llmResponse = document.getElementById("llm-response");
+  const llmHitRate = document.getElementById("llm-hit-rate");
+  const llmLatency = document.getElementById("llm-latency");
+  const llmSaved = document.getElementById("llm-saved");
+  const llmLog = document.getElementById("llm-log");
+
+  const llmCache = new Map();
+  let llmReqs = 0;
+  let llmHits = 0;
+  let llmSavedUsd = 0;
+
+  function detectLang(text) {
+    return /[\u0600-\u06FF]/.test(text) ? "ar" : "fr";
+  }
+
+  function normalizePrompt(raw) {
+    const lang = detectLang(raw);
+    let clean = raw
+      .normalize("NFKC")
+      .trim()
+      .toLowerCase()
+      .replace(/\s+/g, " ")
+      .replace(/[?!.،؟]+$/g, "")
+      .trim();
+    if (lang === "ar") {
+      clean = clean
+        .replace(/[\u064B-\u0652]/g, "")
+        .replace(/[أإآ]/g, "ا")
+        .replace(/ى/g, "ي");
+    }
+    return { lang, key: `${lang}:${clean}` };
+  }
+
+  function mockAnswer(norm) {
+    if (norm.key.includes("mot de passe")) {
+      return {
+        text: "Pour réinitialiser votre mot de passe, ouvrez Paramètres > Sécurité > Modifier le mot de passe.",
+        tokens: 86,
+      };
+    }
+    if (norm.key.includes("كلمة المرور")) {
+      return {
+        text: "لتغيير كلمة المرور، يرجى الدخول إلى إعدادات الحساب ثم اختيار تعديل كلمة المرور.",
+        tokens: 92,
+      };
+    }
+    if (norm.key.includes("الغاء الطلب")) {
+      return {
+        text: "يمكنك إلغاء الطلب قبل الشحن من صفحة طلباتي. إذا تم الشحن، سأحولك إلى أحد الموظفين.",
+        tokens: 104,
+      };
+    }
+    return {
+      text: "Demande prise en charge par Mistral 7B QLoRA. Un résumé structuré est prêt pour l’agent support.",
+      tokens: 94,
+    };
+  }
+
+  function appendLlmLog(entry) {
+    if (!llmLog) return;
+    const li = document.createElement("li");
+    li.textContent = JSON.stringify(entry);
+    llmLog.prepend(li);
+    while (llmLog.children.length > 8) {
+      llmLog.removeChild(llmLog.lastElementChild);
+    }
+  }
+
+  function updateNormPreview() {
+    if (!llmInput || !llmNormKey) return;
+    const { key } = normalizePrompt(llmInput.value || "");
+    llmNormKey.textContent = key || "fr:";
+  }
+
+  function updateLlmMetrics(lastMs) {
+    const rate = llmReqs ? Math.round((llmHits / llmReqs) * 100) : 0;
+    llmHitRate.textContent = `${rate}%`;
+    llmLatency.textContent = `${lastMs} ms`;
+    llmSaved.textContent = `$${llmSavedUsd.toFixed(4)}`;
+  }
+
+  if (llmInput && llmSend) {
+    llmInput.addEventListener("input", updateNormPreview);
+    document.querySelectorAll(".preset-btn").forEach((b) => {
+      b.addEventListener("click", () => {
+        llmInput.value = b.dataset.prompt || "";
+        updateNormPreview();
+      });
+    });
+
+    llmSend.addEventListener("click", () => {
+      const raw = llmInput.value.trim();
+      if (!raw) return;
+      const norm = normalizePrompt(raw);
+      const useCache = Boolean(llmCacheBox && llmCacheBox.checked);
+      llmReqs += 1;
+      const estCost = 0.0018;
+
+      if (useCache && llmCache.has(norm.key)) {
+        llmHits += 1;
+        llmSavedUsd += estCost;
+        const cached = llmCache.get(norm.key);
+        const ms = 4 + (llmReqs % 3);
+        llmResponse.dataset.state = "ok";
+        llmResponse.textContent = `CACHE HIT (${ms} ms · $0) — ${cached.text}`;
+        updateLlmMetrics(ms);
+        appendLlmLog({ event: "chat", lang: norm.lang, cache: "HIT", latency_ms: ms, tokens: 0, cost_usd: 0 });
+      } else {
+        const out = mockAnswer(norm);
+        const ms = 640 + (out.tokens * 2);
+        if (useCache) llmCache.set(norm.key, out);
+        llmResponse.dataset.state = "pending";
+        llmResponse.textContent = `CACHE MISS → Mistral 7B QLoRA (${ms} ms · $${estCost.toFixed(4)}) — ${out.text}`;
+        updateLlmMetrics(ms);
+        appendLlmLog({ event: "chat", lang: norm.lang, cache: "MISS", latency_ms: ms, tokens: out.tokens, cost_usd: estCost });
+      }
+    });
+
+    llmClear.addEventListener("click", () => {
+      llmCache.clear();
+      llmReqs = 0;
+      llmHits = 0;
+      llmSavedUsd = 0;
+      llmHitRate.textContent = "0%";
+      llmLatency.textContent = "-- ms";
+      llmSaved.textContent = "$0.0000";
+      llmResponse.dataset.state = "idle";
+      llmResponse.textContent = "CACHE FLUSHED — next prompt will trigger model inference.";
+      if (llmLog) llmLog.innerHTML = "";
+    });
+
+    updateNormPreview();
+  }
+
+  // TAB 2: SEC1-SEC9 Vision Guardrails Bench
   const confInput = document.getElementById("sim-conf");
   const confOut = document.getElementById("sim-conf-out");
   const tankInput = document.getElementById("sim-tank");
