@@ -12,8 +12,11 @@
       }
     } catch (_) {}
   </script>
-  <title>Mohamed Koussay Ben Messadi — AI, Edge &amp; IoT Engineer</title>
-  <meta name="description" content="Portfolio of Mohamed Koussay Ben Messadi, Telecommunications Engineering student (IoSys) at ESPRIT Tunis. Edge AI, LLMs, IoT systems, and full-stack engineering.">
+  <title>M. K. Ben Messadi — Field Notes &amp; Systems</title>
+  <meta name="description" content="Mohamed Koussay Ben Messadi — 5th-year Telecommunications Engineering (IoSys) at ESPRIT Tunis. Edge AI, quantized vision, LLM agents, and connected hardware.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,483 +25,483 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#top" aria-label="Mohamed Koussay Ben Messadi — Home">
-        <span class="brand-mark" aria-hidden="true">KM</span>
-        <span class="brand-text">Koussay Ben Messadi</span>
+        <span class="brand-id">MKBM</span>
+        <span class="brand-sep" aria-hidden="true">//</span>
+        <span class="brand-sub">2027</span>
       </a>
 
       <nav class="site-nav" aria-label="Primary navigation">
         <ul>
-          <li><a href="#projects" data-i18n="nav_projects">Projects</a></li>
-          <li><a href="#simulator" data-i18n="nav_simulator">SEC1–SEC9 Demo</a></li>
-          <li><a href="#experience" data-i18n="nav_experience">Experience</a></li>
-          <li><a href="#skills" data-i18n="nav_skills">Skills</a></li>
-          <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+          <li><a href="#work"><span class="nav-num">01</span> <span data-i18n="nav_work">Work</span></a></li>
+          <li><a href="#bench"><span class="nav-num">02</span> <span data-i18n="nav_bench">Bench</span></a></li>
+          <li><a href="#logbook"><span class="nav-num">03</span> <span data-i18n="nav_logbook">Logbook</span></a></li>
+          <li><a href="#contact"><span class="nav-num">04</span> <span data-i18n="nav_contact">Contact</span></a></li>
         </ul>
       </nav>
 
       <div class="header-controls">
-        <button type="button" id="lang-toggle" class="icon-btn lang-btn" aria-label="Switch language to French">
+        <button type="button" id="lang-toggle" class="ctrl-btn" aria-label="Switch language to French">
           <span class="lang-label-en">FR</span>
           <span class="lang-label-fr">EN</span>
         </button>
-        <button type="button" id="theme-toggle" class="icon-btn theme-btn">
-          <span class="theme-opt theme-to-dark">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-            </svg>
-            <span class="visually-hidden">Switch to dark theme</span>
-          </span>
-          <span class="theme-opt theme-to-light">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="4"/>
-              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
-            </svg>
-            <span class="visually-hidden">Switch to light theme</span>
-          </span>
+        <button type="button" id="theme-toggle" class="ctrl-btn">
+          <span class="theme-opt theme-to-dark">Dark<span class="visually-hidden"> theme</span></span>
+          <span class="theme-opt theme-to-light">Light<span class="visually-hidden"> theme</span></span>
         </button>
       </div>
     </div>
   </header>
 
   <main id="main-content">
+    <div class="dossier-bar">
+      <div class="container dossier-inner">
+        <span>SPEC. KM-2027</span>
+        <span>36.8065° N, 10.1815° E · TUNIS</span>
+        <span>ESPRIT · TELECOM / IOSYS</span>
+        <span class="dossier-accent" data-i18n="dossier_avail">SEEKING PFE · FEB–JUN 2027</span>
+      </div>
+    </div>
+
     <section id="top" class="hero">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="status-pill">
-            <span class="status-dot" aria-hidden="true"></span>
-            <span data-i18n="hero_status">Open to PFE · Feb – Jun 2027 · Tunis / Hybrid</span>
-          </p>
-          <h1>Mohamed Koussay Ben Messadi</h1>
-          <p class="hero-subtitle" data-i18n="hero_subtitle">
-            Telecommunications Engineering student (IoSys) at ESPRIT building Edge AI pipelines, LLM &amp; voice agents, IoT control systems, and containerized cloud APIs.
+          <p class="eyebrow" data-i18n="hero_eyebrow">MOHAMED KOUSSAY BEN MESSADI — ENGINEERING DOSSIER</p>
+          <h1>
+            <span data-i18n="h1_a">I build small machines that</span>
+            <em class="serif-em" data-i18n="h1_em">see, listen,</em>
+            <span data-i18n="h1_b">and still work when the Wi-Fi drops.</span>
+          </h1>
+          <p class="hero-lead" data-i18n="hero_lead">
+            I’m a final-year Telecom engineering student at ESPRIT (IoSys option, ranked 1st in 4th year). Most of my nights go into squeezing vision models onto Raspberry Pis, wiring sensors to ESP32s over MQTT, and wrapping LLMs inside deterministic code that won’t hallucinate a bad action.
           </p>
 
-          <ul class="badge-row" aria-label="Honors and certifications">
-            <li class="badge badge-accent" data-i18n="badge_rank">Major de Promotion · ESPRIT IoSys (4th yr)</li>
-            <li class="badge">Huawei HCIA-5G</li>
-            <li class="badge">Huawei HCIA-Datacom</li>
-          </ul>
-
-          <div class="cta-row">
-            <a class="btn btn-primary" href="mailto:mohamedkoussay.benmessadi@esprit.tn" data-i18n="cta_email">Email Me</a>
-            <a class="btn btn-secondary" href="#simulator" data-i18n="cta_sim">Interactive Simulator</a>
-            <a class="btn btn-ghost" href="https://github.com/koussay-messaadi" target="_blank" rel="noopener noreferrer">GitHub</a>
-            <a class="btn btn-ghost" href="https://www.linkedin.com/in/koussay-ben-messadi/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <div class="hero-links">
+            <a class="link-primary" href="mailto:mohamedkoussay.benmessadi@esprit.tn" data-i18n="cta_email">Write an email ↗</a>
+            <a class="link-plain" href="#bench" data-i18n="cta_bench">Try the safety bench ↓</a>
+            <a class="link-plain" href="https://github.com/koussay-messaadi" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a class="link-plain" href="https://www.linkedin.com/in/koussay-ben-messadi/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
           </div>
         </div>
 
-        <div class="hero-portrait">
-          <div class="avatar-ring">
+        <figure class="portrait-plate">
+          <div class="portrait-frame">
             <img
               src="assets/photo.jpg"
-              alt="Portrait of Mohamed Koussay Ben Messadi"
-              width="180"
-              height="180"
+              alt="Mohamed Koussay Ben Messadi"
+              width="260"
+              height="260"
               fetchpriority="high"
             >
           </div>
-          <p class="hero-meta">Tunis, Tunisia · AR (Native) · FR (C1) · EN (C1)</p>
-        </div>
+          <figcaption class="fig-cap">
+            <span class="fig-id">FIG. 00</span>
+            <span>M. K. Ben Messadi · Tunis<br>1st in IoSys (4A) · HCIA-5G · HCIA-Datacom</span>
+          </figcaption>
+        </figure>
       </div>
     </section>
 
-    <section class="metrics-strip" aria-label="Key engineering metrics">
-      <div class="container metrics-grid">
-        <div class="metric-card">
-          <p class="metric-value">90.5%</p>
-          <p class="metric-label" data-i18n="metric_map">mAP@0.5 · YOLOv8 (28 classes)</p>
-        </div>
-        <div class="metric-card">
-          <p class="metric-value">-85%</p>
-          <p class="metric-label" data-i18n="metric_cpu">CPU load via VL53L0X ToF gating</p>
-        </div>
-        <div class="metric-card">
-          <p class="metric-value">15 Tools</p>
-          <p class="metric-label" data-i18n="metric_tools">LangGraph voice agent · ~2.5s latency</p>
-        </div>
-        <div class="metric-card">
-          <p class="metric-value">SEC1–SEC9</p>
-          <p class="metric-label" data-i18n="metric_sec">Industrial safety rules &amp; HITL</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="projects" class="section">
+    <section id="work" class="section">
       <div class="container">
-        <div class="section-head">
-          <div>
-            <h2 data-i18n="projects_title">Featured Projects</h2>
-            <p class="section-desc" data-i18n="projects_desc">Selected systems combining embedded hardware, quantized computer vision, LLM agents, and full-stack web/mobile engineering.</p>
-          </div>
-          <div class="filter-bar" role="group" aria-label="Filter projects by domain">
-            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true" data-i18n="filter_all">All</button>
-            <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false" data-i18n="filter_ai">AI &amp; LLMs</button>
-            <button type="button" class="filter-btn" data-filter="edge" aria-pressed="false" data-i18n="filter_edge">Edge AI &amp; IoT</button>
-            <button type="button" class="filter-btn" data-filter="fullstack" aria-pressed="false" data-i18n="filter_fullstack">Full-Stack &amp; Mobile</button>
-          </div>
+        <div class="section-marker">
+          <span class="marker-num">01</span>
+          <h2 data-i18n="work_title">Selected Work</h2>
+          <span class="marker-note" data-i18n="work_note">2 deep dives · 4 ledger entries</span>
         </div>
 
-        <div class="projects-grid">
-          <article class="project-card" data-categories="ai edge">
-            <div class="project-media">
-              <button
-                type="button"
-                class="media-trigger"
-                data-lightbox-src="assets/visionaid_results.png"
-                data-lightbox-title="VisionAid — Training Metrics (96 Epochs)"
-                data-lightbox-caption="YOLOv8 Nano fine-tuned on 8,265 images (28 obstacle classes): 90.5% peak mAP@0.5, 70.6% mAP@0.5-95, 88.5% recall."
-                aria-label="Enlarge VisionAid training metrics chart"
+        <!-- CASE STUDY 01: VISIONAID -->
+        <article class="case-study">
+          <div class="case-copy">
+            <div class="case-meta">
+              <span>CASE 01 · EDGE AI / VOICE AGENT · IEEE PAPER</span>
+              <a class="repo-link" href="https://github.com/koussay-messaadi/VisionAid" target="_blank" rel="noopener noreferrer">github.com/…/VisionAid ↗</a>
+            </div>
+            <h3>VisionAid — <em class="serif-em">Assistive Smart Glasses</em></h3>
+
+            <dl class="case-notes">
+              <div>
+                <dt data-i18n="lbl_problem">Problem</dt>
+                <dd data-i18n="va_problem">A white cane finds curbs at ground level, not a parked van or a low branch ahead. Running YOLO continuously on a Raspberry Pi 4 burns ~70% CPU and drains the battery fast.</dd>
+              </div>
+              <div>
+                <dt data-i18n="lbl_approach">Decision</dt>
+                <dd data-i18n="va_approach">Put a VL53L0X laser ToF sensor on I²C as a low-power “wake word.” Only trigger INT8-quantized YOLO (OpenVINO) when something enters 1.2 m. Push alerts straight to Android over a local WebSocket so warnings still fire offline on the phone’s hotspot.</dd>
+              </div>
+              <div>
+                <dt data-i18n="lbl_reality">Measured</dt>
+                <dd data-i18n="va_reality">90.5% peak mAP@0.5 (70.6% mAP@0.5-95) across 28 pedestrian hazard classes after 96 epochs on 8,265 images · ~85% less CPU load · ~2.5 s end-to-end voice loop (local Whisper → 15-tool LangGraph agent → gTTS).</dd>
+              </div>
+            </dl>
+
+            <pre class="signal-flow" role="region" aria-label="VisionAid signal flow" tabindex="0"><code>[VL53L0X I²C &lt;1.2m] ─► [RPi 4 · YOLOv8 INT8 / OpenVINO] ─(WS :8765)─► [Android Kotlin · QUEUE_FLUSH]
+[Phone Audio/GPS]   ─► [FastAPI · Whisper ─► LangGraph (15 tools)] ──(WS :8000)──► [gTTS MP3]</code></pre>
+
+            <details class="spec-disclosure">
+              <summary data-i18n="spec_toggle">Inspect spatial zoning &amp; extra plot</summary>
+              <div class="spec-body">
+                <p data-i18n="va_extra">Frames (640 px wide) split into three thirds: Left (&lt;213 px), Center (213–426 px), Right (&gt;426 px). Obstacle warnings call Android’s <code>QUEUE_FLUSH</code> so a car warning cuts off a weather answer immediately.</p>
+                <p class="spec-stack"><code>YOLOv8</code> <code>OpenVINO INT8</code> <code>VL53L0X</code> <code>FastAPI</code> <code>LangGraph</code> <code>Whisper</code> <code>Kotlin</code> <code>MJPEG</code></p>
+                <button
+                  type="button"
+                  class="text-action-btn"
+                  data-lightbox-src="assets/visionaid_pr_curve.png"
+                  data-lightbox-title="FIG. 01b — VisionAid Precision-Recall Curve"
+                  data-lightbox-caption="Precision-Recall curve across all 28 pedestrian hazard classes (0.905 mAP@0.5 AUC)."
+                >Open PR Curve (0.905 mAP@0.5) ↗</button>
+              </div>
+            </details>
+          </div>
+
+          <figure class="case-figure">
+            <button
+              type="button"
+              class="figure-btn"
+              data-lightbox-src="assets/visionaid_results.png"
+              data-lightbox-title="FIG. 01 — VisionAid Training Curves (96 Epochs)"
+              data-lightbox-caption="YOLOv8 Nano fine-tuned on 8,265 images (28 classes): 90.5% peak mAP@0.5, 70.6% mAP@0.5-95, 88.5% recall."
+              aria-label="Inspect VisionAid training curves"
+            >
+              <img
+                src="assets/visionaid_results.png"
+                alt="VisionAid YOLOv8 training and validation loss and mAP curves across 96 epochs"
+                width="2400"
+                height="1200"
+                loading="lazy"
               >
-                <img
-                  src="assets/visionaid_results.png"
-                  alt="VisionAid YOLOv8 training and validation loss and mAP curves across 96 epochs"
-                  width="2400"
-                  height="1200"
-                  loading="lazy"
-                >
-              </button>
-            </div>
-            <div class="project-body">
-              <div class="project-meta-row">
-                <span class="tag tag-accent">Flagship · IEEE Paper</span>
-                <a class="repo-link" href="https://github.com/koussay-messaadi/VisionAid" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-              </div>
-              <h3>VisionAid — Assistive Smart Glasses</h3>
-              <p data-i18n="p_visionaid_desc">
-                Edge-AI navigation assistant for visually impaired users combining a Raspberry Pi 4 (VL53L0X ToF gating + INT8 OpenVINO YOLO), a FastAPI + LangGraph 15-tool voice agent (Whisper STT, VLM, Maps, gTTS), and a native Kotlin Android app with dual WebSockets and MJPEG streaming.
-              </p>
-              <ul class="chip-list">
-                <li>YOLOv8</li><li>OpenVINO INT8</li><li>VL53L0X I²C</li><li>FastAPI</li><li>LangGraph</li><li>Kotlin</li><li>WebSocket</li>
-              </ul>
-              <details class="arch-details">
-                <summary data-i18n="arch_toggle">Architecture &amp; benchmarks</summary>
-                <ul>
-                  <li><strong>Sensor gating:</strong> VL53L0X triggers inference only under 1.2 m (cuts CPU load by ~85% vs continuous 20 FPS).</li>
-                  <li><strong>Spatial zones:</strong> 640 px frame split into Left (&lt;213 px), Center (213–426 px), Right (&gt;426 px), spoken with <code>QUEUE_FLUSH</code> priority.</li>
-                  <li><strong>Offline safety:</strong> Pi ↔ Android direct WebSocket (<code>:8765</code>) works over the phone hotspot with zero Internet.</li>
-                  <li>
-                    <button
-                      type="button"
-                      class="inline-link-btn"
-                      data-lightbox-src="assets/visionaid_pr_curve.png"
-                      data-lightbox-title="VisionAid — Precision-Recall Curve"
-                      data-lightbox-caption="Precision-Recall curve across all 28 pedestrian obstacle categories (0.905 mAP@0.5 AUC)."
-                    >View PR Curve (0.905 mAP@0.5)</button>
-                  </li>
-                </ul>
-              </details>
-            </div>
-          </article>
+            </button>
+            <figcaption class="fig-cap">
+              <span class="fig-id">FIG. 01</span>
+              <span data-i18n="fig01_cap">96-epoch fine-tuning log (box/cls/dfl loss, P/R, mAP50 = 0.905). Click to inspect.</span>
+            </figcaption>
+          </figure>
+        </article>
 
-          <article class="project-card" data-categories="ai edge">
-            <div class="project-media">
-              <button
-                type="button"
-                class="media-trigger"
-                data-lightbox-src="assets/serre_dashboard.png"
-                data-lightbox-title="Smart Tomato Greenhouse — Real-Time Dashboard"
-                data-lightbox-caption="Flask + SQLite local dashboard showing live ESP32/MQTT telemetry, pump status, and active SEC1–SEC9 rules."
-                aria-label="Enlarge Smart Tomato Greenhouse overview dashboard"
+        <!-- CASE STUDY 02: SMART TOMATO GREENHOUSE -->
+        <article class="case-study case-study-flip">
+          <div class="case-copy">
+            <div class="case-meta">
+              <span>CASE 02 · IOT / CONTROL / ONNX</span>
+              <a class="repo-link" href="https://github.com/koussay-messaadi/Smart-Tomato-Greenhouse" target="_blank" rel="noopener noreferrer">github.com/…/Smart-Tomato-Greenhouse ↗</a>
+            </div>
+            <h3>Smart Tomato Greenhouse — <em class="serif-em">Guarded Fertigation</em></h3>
+
+            <dl class="case-notes">
+              <div>
+                <dt data-i18n="lbl_problem">Problem</dt>
+                <dd data-i18n="sg_problem">A false positive from a camera shouldn’t poison a crop or run a dosing pump dry. Most student greenhouse demos wire detection straight to a relay with zero safeguards.</dd>
+              </div>
+              <div>
+                <dt data-i18n="lbl_approach">Decision</dt>
+                <dd data-i18n="sg_approach">Split real-time hardware (ESP32 C++: DHT22, soil moisture, HC-SR04 tank level, relays) from vision and UI (Raspberry Pi 4: Flask, SQLite, Mosquitto MQTT). Because inspections run every 10 minutes, plain ONNX Runtime beats complex INT8 calibration.</dd>
+              </div>
+              <div>
+                <dt data-i18n="lbl_reality">Safeguards</dt>
+                <dd data-i18n="sg_reality">Nine hard-coded rules (SEC1–SEC9) sit between YOLOv8 and the calcium pump: ≥75% BER confidence, 60s max pulse, 3 doses/24h, 4h cooldown, tank ≥20%, dual E-stop, and optional human-in-the-loop sign-off (SEC9).</dd>
+              </div>
+            </dl>
+
+            <pre class="signal-flow" role="region" aria-label="Greenhouse MQTT flow" tabindex="0"><code>[ESP32 · DHT22 / Soil / HC-SR04] ─(MQTT serre/capteurs/*)─► [Mosquitto :1883]
+[RPi 4 · YOLOv8n ONNX + SEC1–9]  ─(MQTT serre/commande/*)─► [Ca Dosing &amp; Valve Relays]</code></pre>
+
+            <details class="spec-disclosure">
+              <summary data-i18n="spec_toggle_sg">Inspect extra dashboard captures</summary>
+              <div class="spec-body">
+                <p data-i18n="sg_extra">Also runs a second PlantVillage model (10 tomato leaf diseases) that issues treatment alerts without auto-dosing. Includes a hardware-free simulator mode.</p>
+                <p class="spec-stack"><code>YOLOv8n ONNX</code> <code>ESP32 C++</code> <code>paho-mqtt</code> <code>Mosquitto</code> <code>Flask</code> <code>SQLite</code> <code>Docker</code></p>
+                <div class="inline-actions">
+                  <button
+                    type="button"
+                    class="text-action-btn"
+                    data-lightbox-src="assets/serre_detections.png"
+                    data-lightbox-title="FIG. 02b — Greenhouse AI Detections"
+                    data-lightbox-caption="BER fruit defect and 10 PlantVillage leaf-disease history with confidence scores."
+                  >Detections View ↗</button>
+                  <button
+                    type="button"
+                    class="text-action-btn"
+                    data-lightbox-src="assets/serre_commandes.png"
+                    data-lightbox-title="FIG. 02c — Controls &amp; SEC1–SEC9 Rules"
+                    data-lightbox-caption="Manual override panel, emergency stop (SEC6/SEC7), and HITL approval toggle (SEC9)."
+                  >Controls View ↗</button>
+                </div>
+              </div>
+            </details>
+          </div>
+
+          <figure class="case-figure">
+            <button
+              type="button"
+              class="figure-btn"
+              data-lightbox-src="assets/serre_dashboard.png"
+              data-lightbox-title="FIG. 02 — Smart Tomato Greenhouse Overview"
+              data-lightbox-caption="Local Flask + SQLite dashboard running on Raspberry Pi 4 over LAN Wi-Fi."
+              aria-label="Inspect Smart Tomato Greenhouse dashboard"
+            >
+              <img
+                src="assets/serre_dashboard.png"
+                alt="Smart Tomato Greenhouse local web dashboard showing live sensor telemetry and status"
+                width="1920"
+                height="945"
+                loading="lazy"
               >
-                <img
-                  src="assets/serre_dashboard.png"
-                  alt="Smart Tomato Greenhouse web dashboard displaying sensor readings, reservoir level, and system status"
-                  width="1920"
-                  height="945"
-                  loading="lazy"
-                >
-              </button>
-            </div>
-            <div class="project-body">
-              <div class="project-meta-row">
-                <span class="tag">Edge AI · IoT</span>
-                <a class="repo-link" href="https://github.com/koussay-messaadi/Smart-Tomato-Greenhouse" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-              </div>
-              <h3>Smart Tomato Greenhouse</h3>
-              <p data-i18n="p_serre_desc">
-                Precision-agriculture prototype uniting YOLOv8n (ONNX) fruit BER &amp; 10 PlantVillage leaf-disease detection on Raspberry Pi 4 (Flask + SQLite) with an ESP32 sensor/actuator node over MQTT (Mosquitto), protected by 9 calcium fertigation safety rules (SEC1–SEC9).
-              </p>
-              <ul class="chip-list">
-                <li>YOLOv8n ONNX</li><li>ESP32 C++</li><li>MQTT</li><li>Mosquitto</li><li>Flask</li><li>SQLite</li><li>Docker</li>
-              </ul>
-              <details class="arch-details">
-                <summary data-i18n="arch_toggle">Architecture &amp; screenshots</summary>
-                <ul>
-                  <li><strong>Telemetry &amp; control:</strong> ESP32 publishes DHT22, soil moisture &amp; HC-SR04 tank level; subscribes to dosing pump &amp; valve topics.</li>
-                  <li><strong>Inference:</strong> Periodic ONNX Runtime check every 10 min; calcium injection requires BER confidence ≥ 75% and all SEC1–SEC9 checks passing.</li>
-                  <li>
-                    <button
-                      type="button"
-                      class="inline-link-btn"
-                      data-lightbox-src="assets/serre_detections.png"
-                      data-lightbox-title="Smart Tomato Greenhouse — AI Detections View"
-                      data-lightbox-caption="Detection log for BER fruit defects and 10 PlantVillage leaf diseases with confidence thresholds."
-                    >View Detections</button>
-                    ·
-                    <button
-                      type="button"
-                      class="inline-link-btn"
-                      data-lightbox-src="assets/serre_commandes.png"
-                      data-lightbox-title="Smart Tomato Greenhouse — Controls &amp; Safety Rules"
-                      data-lightbox-caption="Manual override panel, emergency stop (SEC6/SEC7), and HITL manual approval (SEC9)."
-                    >View Controls</button>
-                  </li>
-                </ul>
-              </details>
-            </div>
-          </article>
+            </button>
+            <figcaption class="fig-cap">
+              <span class="fig-id">FIG. 02</span>
+              <span data-i18n="fig02_cap">Local LAN dashboard (Flask + SQLite + Mosquitto on RPi 4). Click to inspect.</span>
+            </figcaption>
+          </figure>
+        </article>
 
-          <article class="project-card" data-categories="ai fullstack">
-            <div class="project-body project-body-compact">
-              <div class="project-meta-row">
-                <span class="tag">MERN · RBAC · AI</span>
-                <a class="repo-link" href="https://github.com/koussay-messaadi/Intelligent-School-ERP" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-              </div>
-              <h3>Intelligent School ERP</h3>
-              <p data-i18n="p_erp_desc">
-                Full-stack MERN school management platform featuring 6 RBAC dashboards (Admin, Director, Supervisors, Teachers, Parents/Students), Tunisian bulletin calculation engine, one-tap attendance, tuition tracking, AI parent chatbot, and explainable dropout-risk scoring.
-              </p>
-              <ul class="chip-list">
-                <li>React 19</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>Tailwind CSS</li><li>JWT</li><li>Docker</li>
-              </ul>
+        <!-- ENGINEERING LEDGER (03 - 06) -->
+        <div class="ledger-wrap">
+          <div class="ledger-head">
+            <h3 class="ledger-title" data-i18n="ledger_title">Archive Ledger (03–06)</h3>
+            <div class="filter-bar" role="group" aria-label="Filter archive projects">
+              <button type="button" class="filter-btn" data-filter="all" aria-pressed="true" data-i18n="filter_all">All</button>
+              <button type="button" class="filter-btn" data-filter="edge" aria-pressed="false" data-i18n="filter_edge">Edge &amp; Mobile</button>
+              <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false" data-i18n="filter_ai">AI &amp; Data</button>
+              <button type="button" class="filter-btn" data-filter="systems" aria-pressed="false" data-i18n="filter_systems">Web Systems</button>
             </div>
-          </article>
+          </div>
 
-          <article class="project-card" data-categories="fullstack">
-            <div class="project-body project-body-compact">
-              <div class="project-meta-row">
-                <span class="tag">Internship · Hydra Net TN</span>
-                <a class="repo-link" href="https://github.com/koussay-messaadi/B2C-Ecommerce-Platform" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <ul class="ledger-list">
+            <li class="ledger-row" data-categories="ai systems">
+              <span class="row-num">03</span>
+              <div class="row-main">
+                <h4>Intelligent School ERP</h4>
+                <p data-i18n="l_erp">MERN platform with 6 RBAC dashboards, official Tunisian grade/bulletin engine, one-tap attendance, tuition tracking, parent AI chatbot, and explainable dropout-risk scoring.</p>
               </div>
-              <h3>B2C E-Commerce Platform</h3>
-              <p data-i18n="p_ecom_desc">
-                Modular B2C commerce platform built during my software engineering internship: Laravel REST API secured with JWT, React + TypeScript storefront and admin inventory dashboard, normalized MySQL schema, Postman test suite, and Docker Compose setup.
-              </p>
-              <ul class="chip-list">
-                <li>Laravel</li><li>React</li><li>TypeScript</li><li>MySQL</li><li>JWT</li><li>Docker Compose</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="project-card" data-categories="ai fullstack">
-            <div class="project-body project-body-compact">
-              <div class="project-meta-row">
-                <span class="tag">Microservice · Geospatial</span>
-                <a class="repo-link" href="https://github.com/koussay-messaadi/Microservice-Warehouse" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <span class="row-stack">React 19 · Node · MongoDB · JWT</span>
+              <a class="row-link" href="https://github.com/koussay-messaadi/Intelligent-School-ERP" target="_blank" rel="noopener noreferrer">Repo ↗</a>
+            </li>
+            <li class="ledger-row" data-categories="systems">
+              <span class="row-num">04</span>
+              <div class="row-main">
+                <h4>B2C E-Commerce Platform</h4>
+                <p data-i18n="l_ecom">Full commerce backend &amp; storefront built at Hydra Net TN: Laravel REST API, React/TypeScript UI, normalized MySQL schema, JWT auth, Postman suite, Docker Compose.</p>
               </div>
-              <h3>Microservice Warehouse</h3>
-              <p data-i18n="p_warehouse_desc">
-                Fleet-logistics microservice assigning e-scooters to optimal warehouses using MongoDB <code>$geoNear</code> geospatial aggregation pipelines, OpenAPI/Swagger documentation, automated PDFKit reports, and OpenAI-assisted routing recommendations.
-              </p>
-              <ul class="chip-list">
-                <li>Node.js</li><li>MongoDB</li><li>$geoNear</li><li>Swagger</li><li>PDFKit</li><li>OpenAI API</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="project-card" data-categories="edge fullstack">
-            <div class="project-body project-body-compact">
-              <div class="project-meta-row">
-                <span class="tag">Android · MVVM</span>
-                <a class="repo-link" href="https://github.com/koussay-messaadi/SmartPillBox" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <span class="row-stack">Laravel · React · TS · MySQL</span>
+              <a class="row-link" href="https://github.com/koussay-messaadi/B2C-Ecommerce-Platform" target="_blank" rel="noopener noreferrer">Repo ↗</a>
+            </li>
+            <li class="ledger-row" data-categories="ai systems">
+              <span class="row-num">05</span>
+              <div class="row-main">
+                <h4>Microservice Warehouse</h4>
+                <p data-i18n="l_ware">Logistics microservice matching e-scooters to nearest warehouses using MongoDB <code>$geoNear</code> pipelines, Swagger docs, PDFKit reports, and OpenAI routing tips.</p>
               </div>
-              <h3>SmartPillBox</h3>
-              <p data-i18n="p_pillbox_desc">
-                Native Android medication management app built with Kotlin, MVVM architecture, Room database (5 normalized entities), CameraX barcode scanning, exact <code>AlarmManager</code> reminders, drug-interaction checks, and spoken TTS prompts.
-              </p>
-              <ul class="chip-list">
-                <li>Kotlin</li><li>MVVM</li><li>Room DB</li><li>CameraX</li><li>AlarmManager</li><li>TTS</li>
-              </ul>
-            </div>
-          </article>
+              <span class="row-stack">Node · MongoDB · Swagger</span>
+              <a class="row-link" href="https://github.com/koussay-messaadi/Microservice-Warehouse" target="_blank" rel="noopener noreferrer">Repo ↗</a>
+            </li>
+            <li class="ledger-row" data-categories="edge">
+              <span class="row-num">06</span>
+              <div class="row-main">
+                <h4>SmartPillBox</h4>
+                <p data-i18n="l_pill">Native Android medication tracker: Kotlin MVVM, Room DB (5 entities), CameraX barcode scanning, exact <code>AlarmManager</code> reminders, interaction checks, TTS prompts.</p>
+              </div>
+              <span class="row-stack">Kotlin · Room · CameraX</span>
+              <a class="row-link" href="https://github.com/koussay-messaadi/SmartPillBox" target="_blank" rel="noopener noreferrer">Repo ↗</a>
+            </li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <section id="simulator" class="section section-alt">
+    <section id="bench" class="section section-alt">
       <div class="container">
-        <div class="section-head">
-          <div>
-            <h2 data-i18n="sim_title">Interactive Safety Engine Demo (SEC1–SEC9)</h2>
-            <p class="section-desc" data-i18n="sim_desc">
-              Test the calcium fertigation safety engine from Smart Tomato Greenhouse right in your browser. Adjust sensor inputs, toggle Emergency Stop or Human-In-The-Loop (SEC9), and trigger a simulated YOLOv8 BER detection.
-            </p>
-          </div>
+        <div class="section-marker">
+          <span class="marker-num">02</span>
+          <h2 data-i18n="bench_title">Field Bench — SEC1–SEC9 Logic</h2>
+          <span class="marker-note" data-i18n="bench_note">Live browser port of decision.py</span>
         </div>
 
-        <div class="sim-layout">
-          <div class="sim-panel">
-            <div class="control-group">
-              <div class="control-label-row">
-                <label for="sim-conf" data-i18n="sim_conf_label">BER Detection Confidence</label>
+        <p class="bench-intro" data-i18n="bench_desc">
+          A stripped-down test bench for the calcium fertigation gate in Case 02. Try dropping the reservoir below 20%, flipping the Emergency Stop, or turning on SEC9 human-in-the-loop sign-off before firing a BER detection.
+        </p>
+
+        <div class="bench-chassis">
+          <div class="bench-col bench-inputs">
+            <div class="chassis-bar">
+              <span>INPUT PANEL</span>
+              <span>UNIT: CA-DOSER-01</span>
+            </div>
+
+            <div class="dial-group">
+              <div class="dial-row">
+                <label for="sim-conf" data-i18n="sim_conf_label">BER Confidence (gate ≥ 75%)</label>
                 <output id="sim-conf-out" for="sim-conf">88%</output>
               </div>
               <input id="sim-conf" type="range" min="40" max="99" value="88">
-              <p class="control-hint" data-i18n="sim_conf_hint">Threshold required to trigger calcium dosing: ≥ 75%</p>
             </div>
 
-            <div class="control-group">
-              <div class="control-label-row">
-                <label for="sim-tank" data-i18n="sim_tank_label">Reservoir Level (SEC4)</label>
+            <div class="dial-group">
+              <div class="dial-row">
+                <label for="sim-tank" data-i18n="sim_tank_label">Tank Level SEC4 (min 20%)</label>
                 <output id="sim-tank-out" for="sim-tank">72%</output>
               </div>
               <input id="sim-tank" type="range" min="0" max="100" value="72">
-              <p class="control-hint" data-i18n="sim_tank_hint">Minimum safe level to protect pump from dry-run: ≥ 20%</p>
             </div>
 
-            <div class="toggle-grid">
-              <label class="switch-card">
+            <div class="switch-row">
+              <label class="hw-switch">
                 <input id="sim-estop" type="checkbox">
-                <span>
-                  <strong>SEC6/SEC7</strong>
-                  <small data-i18n="sim_estop">Emergency Stop Active</small>
+                <span class="hw-body">
+                  <strong>SEC6 / SEC7</strong>
+                  <small data-i18n="sim_estop">E-Stop Latch</small>
                 </span>
               </label>
-
-              <label class="switch-card">
+              <label class="hw-switch">
                 <input id="sim-hitl" type="checkbox">
-                <span>
-                  <strong>SEC9 (HITL)</strong>
-                  <small data-i18n="sim_hitl">Require Manual Approval</small>
+                <span class="hw-body">
+                  <strong>SEC9 · HITL</strong>
+                  <small data-i18n="sim_hitl">Human Sign-Off</small>
                 </span>
               </label>
             </div>
 
-            <div class="sim-actions">
-              <button type="button" id="sim-trigger" class="btn btn-primary" data-i18n="sim_trigger">Trigger BER Detection</button>
-              <button type="button" id="sim-approve" class="btn btn-secondary" hidden data-i18n="sim_approve">Approve Injection (HITL)</button>
-              <button type="button" id="sim-reset" class="btn btn-ghost" data-i18n="sim_reset">Reset Counters</button>
+            <div class="bench-btns">
+              <button type="button" id="sim-trigger" class="btn-hw btn-hw-accent" data-i18n="sim_trigger">Fire BER Event</button>
+              <button type="button" id="sim-approve" class="btn-hw" hidden data-i18n="sim_approve">Approve Dose (SEC9)</button>
+              <button type="button" id="sim-reset" class="btn-hw btn-hw-quiet" data-i18n="sim_reset">Reset</button>
             </div>
 
-            <div id="sim-result" class="sim-result" role="status" aria-live="polite" data-state="idle">
-              Ready — click "Trigger BER Detection" to evaluate SEC1–SEC9 rules.
+            <div id="sim-result" class="bench-status" role="status" aria-live="polite" data-state="idle">
+              IDLE — awaiting simulated detection event.
             </div>
           </div>
 
-          <div class="sim-panel">
-            <div class="sim-stats">
+          <div class="bench-col bench-readout">
+            <div class="chassis-bar">
+              <span>INTERLOCKS</span>
+              <span>MAX PULSE: 60S (SEC1)</span>
+            </div>
+
+            <div class="readout-strip">
               <div>
-                <span class="stat-k" data-i18n="sim_stat_count">Injections (24h)</span>
-                <strong id="sim-count" class="stat-v">0 / 3</strong>
+                <span class="ro-k" data-i18n="sim_stat_count">DOSES / 24H</span>
+                <strong id="sim-count" class="ro-v">0 / 3</strong>
               </div>
               <div>
-                <span class="stat-k" data-i18n="sim_stat_cooldown">Cooldown (SEC3)</span>
-                <strong id="sim-cooldown" class="stat-v">Clear</strong>
-              </div>
-              <div>
-                <span class="stat-k" data-i18n="sim_stat_duration">Max Duration (SEC1)</span>
-                <strong class="stat-v">60s</strong>
+                <span class="ro-k" data-i18n="sim_stat_cooldown">COOLDOWN (SEC3)</span>
+                <strong id="sim-cooldown" class="ro-v">READY</strong>
               </div>
             </div>
 
-            <ul class="rules-list" aria-label="Safety rule evaluation checklist">
-              <li id="rule-estop" data-status="ok"><span>SEC6/7</span> Emergency stop inactive</li>
-              <li id="rule-tank" data-status="ok"><span>SEC4</span> Reservoir ≥ 20%</li>
-              <li id="rule-daily" data-status="ok"><span>SEC2</span> Daily limit (&lt; 3 / 24h)</li>
-              <li id="rule-cooldown" data-status="ok"><span>SEC3</span> Cooldown (4h between doses)</li>
-              <li id="rule-hitl" data-status="ok"><span>SEC9</span> Human-in-the-loop gate</li>
+            <ul class="lamp-list" aria-label="Safety interlock checklist">
+              <li id="rule-estop" data-status="ok"><i class="led" aria-hidden="true"></i><code>SEC6/7</code><span>Emergency stop clear</span><b class="state-word">PASS</b></li>
+              <li id="rule-tank" data-status="ok"><i class="led" aria-hidden="true"></i><code>SEC4</code><span>Tank level ≥ 20%</span><b class="state-word">PASS</b></li>
+              <li id="rule-daily" data-status="ok"><i class="led" aria-hidden="true"></i><code>SEC2</code><span>Daily quota (&lt; 3)</span><b class="state-word">PASS</b></li>
+              <li id="rule-cooldown" data-status="ok"><i class="led" aria-hidden="true"></i><code>SEC3</code><span>4h absorb cooldown</span><b class="state-word">PASS</b></li>
+              <li id="rule-hitl" data-status="ok"><i class="led" aria-hidden="true"></i><code>SEC9</code><span>Manual approval gate</span><b class="state-word">AUTO</b></li>
             </ul>
 
-            <h3 class="log-heading" data-i18n="sim_log_title">Decision Log</h3>
-            <ol id="sim-log" class="sim-log"></ol>
+            <div class="serial-box">
+              <p class="serial-title">SERIAL LOG</p>
+              <ol id="sim-log" class="serial-log"></ol>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="experience" class="section">
-      <div class="container split-grid">
-        <div>
-          <h2 data-i18n="exp_title">Experience</h2>
-          <ol class="timeline">
-            <li class="timeline-item">
-              <p class="timeline-date">07/2026 – 09/2026 · Tunis</p>
-              <h3>ESPRIT — R&amp;D Edge AI &amp; Embedded Systems Intern</h3>
-              <p data-i18n="exp_esprit">
-                Built VisionAid smart glasses: VL53L0X ToF hardware gating (I²C, −85% CPU), INT8 OpenVINO YOLOv8 (90.5% mAP@0.5, 28 classes) on Raspberry Pi 4, 15-tool LangGraph voice agent with Whisper STT, and native Kotlin Android app over dual WebSockets + MJPEG.
-              </p>
-            </li>
-            <li class="timeline-item">
-              <p class="timeline-date">07/2026 – 09/2026 · Tunis</p>
-              <h3>NeoCorteX Solutions — AI &amp; Cloud Engineering Intern</h3>
-              <p data-i18n="exp_neocortex">
-                Built a bilingual French/Arabic customer support LLM assistant: QLoRA fine-tuning of Mistral 7B on 15K+ curated samples (stratified ETL, cleaning, evaluation) and FastAPI inference API with TTL caching, latency/cost tracking, Docker, and Google Cloud Run deployment.
-              </p>
-            </li>
-            <li class="timeline-item">
-              <p class="timeline-date">07/2025 – 09/2025 · Tunis</p>
-              <h3>Hydra Net TN — Full-Stack Developer Intern</h3>
-              <p data-i18n="exp_hydra">
-                Delivered a complete B2C e-commerce platform using a Laravel REST API, React + TypeScript UI, normalized MySQL schema, JWT authentication, persistent cart, Postman test suite, and Docker Compose.
-              </p>
-            </li>
-          </ol>
-        </div>
-
-        <div>
-          <h2 data-i18n="edu_title">Education &amp; Certifications</h2>
-          <ol class="timeline">
-            <li class="timeline-item">
-              <p class="timeline-date">2022 – 2027 (expected) · Tunis</p>
-              <h3>ESPRIT — Engineering Degree in Telecommunications (IoSys)</h3>
-              <p data-i18n="edu_esprit">
-                Option: IoT, AI &amp; Intelligent Systems. Ranked 1st (Major de promotion) in 4th year (2025–2026). Integrated Preparatory Cycle in Maths, Physics &amp; CS (2022–2024).
-              </p>
-            </li>
-            <li class="timeline-item">
-              <p class="timeline-date">Tunis</p>
-              <h3>Lycée Pilote Bourguiba de Tunis</h3>
-              <p data-i18n="edu_bac">Baccalaureate in Mathematical Sciences.</p>
-            </li>
-            <li class="timeline-item">
-              <p class="timeline-date">Huawei Certified ICT Associate</p>
-              <h3>HCIA-5G &amp; HCIA-Datacom</h3>
-              <p data-i18n="edu_certs">5G architecture (NSA/SA, SBA, eMBB/mMTC/URLLC), TCP/IP, routing, switching, VLANs, and network security fundamentals.</p>
-            </li>
-          </ol>
-        </div>
-      </div>
-    </section>
-
-    <section id="skills" class="section section-alt">
+    <section id="logbook" class="section">
       <div class="container">
-        <h2 data-i18n="skills_title">Technical Skills</h2>
-        <div class="skills-grid">
-          <div class="skill-card">
-            <h3 data-i18n="skill_ai">AI &amp; Computer Vision</h3>
-            <ul class="chip-list">
-              <li>Python</li><li>PyTorch</li><li>Hugging Face</li><li>QLoRA / LoRA</li><li>LangGraph</li><li>YOLOv8</li><li>OpenVINO (INT8)</li><li>ONNX Runtime</li><li>OpenCV</li><li>Whisper STT</li>
-            </ul>
+        <div class="section-marker">
+          <span class="marker-num">03</span>
+          <h2 data-i18n="logbook_title">Logbook</h2>
+          <span class="marker-note">2022 – 2027</span>
+        </div>
+
+        <div class="logbook-grid">
+          <div>
+            <h3 class="sub-head" data-i18n="exp_title">Field Experience</h3>
+            <ol class="log-entries">
+              <li>
+                <span class="log-date">07–09 / 2026</span>
+                <div>
+                  <h4>ESPRIT — R&amp;D Edge AI &amp; Embedded Intern</h4>
+                  <p data-i18n="exp_esprit">Built VisionAid smart glasses: VL53L0X I²C gating (−85% CPU), INT8 OpenVINO YOLOv8 (90.5% mAP@0.5), 15-tool LangGraph voice agent with local Whisper, Kotlin Android app with dual WebSockets + MJPEG.</p>
+                </div>
+              </li>
+              <li>
+                <span class="log-date">07–09 / 2026</span>
+                <div>
+                  <h4>NeoCorteX Solutions — AI &amp; Cloud Intern</h4>
+                  <p data-i18n="exp_neocortex">Bilingual FR/AR support assistant: QLoRA fine-tuning of Mistral 7B on 15K+ curated pairs (stratified ETL, cleaning, evaluation) and FastAPI inference API with TTL cache, latency/cost logs, Docker, Google Cloud Run.</p>
+                </div>
+              </li>
+              <li>
+                <span class="log-date">07–09 / 2025</span>
+                <div>
+                  <h4>Hydra Net TN — Full-Stack Developer Intern</h4>
+                  <p data-i18n="exp_hydra">Delivered a B2C e-commerce platform: Laravel REST API, React + TypeScript storefront, normalized MySQL schema, JWT auth, persistent cart, Postman tests, Docker Compose.</p>
+                </div>
+              </li>
+            </ol>
           </div>
-          <div class="skill-card">
-            <h3 data-i18n="skill_cloud">Cloud, APIs &amp; DevOps</h3>
-            <ul class="chip-list">
-              <li>FastAPI</li><li>Flask</li><li>Pydantic</li><li>REST APIs</li><li>WebSocket</li><li>Docker</li><li>Google Cloud Run</li><li>Git &amp; GitHub</li><li>Linux</li><li>MySQL</li><li>MongoDB</li><li>SQLite</li>
-            </ul>
-          </div>
-          <div class="skill-card">
-            <h3 data-i18n="skill_edge">Embedded, IoT &amp; Telecom</h3>
-            <ul class="chip-list">
-              <li>Raspberry Pi 4</li><li>ESP32</li><li>C / C++</li><li>MQTT (Mosquitto)</li><li>I²C / GPIO</li><li>LoRaWAN</li><li>5G &amp; Datacom</li><li>TCP/IP</li><li>Kotlin (Android)</li><li>React / TypeScript</li><li>Laravel</li>
-            </ul>
+
+          <div>
+            <h3 class="sub-head" data-i18n="edu_title">Education &amp; Stack</h3>
+            <ol class="log-entries">
+              <li>
+                <span class="log-date">2022 – 2027</span>
+                <div>
+                  <h4>ESPRIT — Engineering in Telecommunications (IoSys)</h4>
+                  <p data-i18n="edu_esprit">IoT, AI &amp; Intelligent Systems. Ranked 1st (Major de promotion) in 4th year (2025–2026). Integrated Preparatory Cycle (2022–2024).</p>
+                </div>
+              </li>
+              <li>
+                <span class="log-date">TUNIS</span>
+                <div>
+                  <h4>Lycée Pilote Bourguiba de Tunis</h4>
+                  <p data-i18n="edu_bac">Baccalaureate in Mathematical Sciences.</p>
+                </div>
+              </li>
+              <li>
+                <span class="log-date">HUAWEI</span>
+                <div>
+                  <h4>HCIA-5G &amp; HCIA-Datacom</h4>
+                  <p data-i18n="edu_certs">5G architecture (NSA/SA, SBA, URLLC/eMBB/mMTC), TCP/IP, routing, switching, VLANs, network security basics.</p>
+                </div>
+              </li>
+            </ol>
+
+            <dl class="stack-index">
+              <div>
+                <dt>AI / VISION</dt>
+                <dd>Python, PyTorch, Hugging Face, QLoRA, LangGraph, YOLOv8, OpenVINO INT8, ONNX, OpenCV, Whisper</dd>
+              </div>
+              <div>
+                <dt>CLOUD / API</dt>
+                <dd>FastAPI, Flask, Pydantic, REST, WebSocket, Docker, Google Cloud Run, Linux, Git, MySQL, MongoDB, SQLite</dd>
+              </div>
+              <div>
+                <dt>EDGE / NET</dt>
+                <dd>Raspberry Pi 4, ESP32, C/C++, MQTT (Mosquitto), I²C/GPIO, LoRaWAN, 5G/Datacom, TCP/IP, Kotlin, React/TS, Laravel</dd>
+              </div>
+            </dl>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="contact" class="section">
-      <div class="container contact-box">
-        <div>
-          <h2 data-i18n="contact_title">Let’s Connect</h2>
-          <p data-i18n="contact_desc">
-            I am actively looking for a 4 to 6 month PFE internship (February – June 2027) in Applied AI, LLM/Agentic Systems, Edge AI, or IoT Engineering.
-          </p>
+    <section id="contact" class="section section-contact">
+      <div class="container">
+        <div class="section-marker">
+          <span class="marker-num">04</span>
+          <h2 data-i18n="contact_title">Direct Line</h2>
+          <span class="marker-note" data-i18n="contact_note">AR (Native) · FR (C1) · EN (C1)</span>
         </div>
-        <div class="contact-links">
-          <a class="btn btn-primary" href="mailto:mohamedkoussay.benmessadi@esprit.tn">mohamedkoussay.benmessadi@esprit.tn</a>
-          <a class="btn btn-secondary" href="tel:+21620042271">+216 20 042 271</a>
-          <a class="btn btn-ghost" href="https://www.linkedin.com/in/koussay-ben-messadi/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-          <a class="btn btn-ghost" href="https://github.com/koussay-messaadi" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+
+        <div class="contact-grid">
+          <p class="contact-copy" data-i18n="contact_desc">
+            Looking for a 4–6 month PFE internship starting February 2027 — ideally somewhere building real Edge AI, agentic software, or connected systems that ship past a slide deck.
+          </p>
+          <ul class="contact-list">
+            <li><span>EMAIL</span><a href="mailto:mohamedkoussay.benmessadi@esprit.tn">mohamedkoussay.benmessadi@esprit.tn ↗</a></li>
+            <li><span>GITHUB</span><a href="https://github.com/koussay-messaadi" target="_blank" rel="noopener noreferrer">github.com/koussay-messaadi ↗</a></li>
+            <li><span>LINKEDIN</span><a href="https://www.linkedin.com/in/koussay-ben-messadi/" target="_blank" rel="noopener noreferrer">linkedin.com/in/koussay-ben-messadi ↗</a></li>
+            <li><span>BASE</span><span>Tunis, Tunisia</span></li>
+          </ul>
         </div>
       </div>
     </section>
@@ -506,8 +509,8 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© 2026 Mohamed Koussay Ben Messadi</p>
-      <p data-i18n="footer_note">Tunis, Tunisia · Built with semantic HTML, modern CSS &amp; vanilla JS</p>
+      <span>© 2026 Mohamed Koussay Ben Messadi</span>
+      <span>REV. 2026.12 · TUNIS</span>
     </div>
   </footer>
 
@@ -515,7 +518,7 @@
     <div class="lightbox-head">
       <h1 id="lightbox-title">Preview</h1>
       <form method="dialog">
-        <button type="submit" value="close" class="btn btn-ghost btn-sm" autofocus>Close</button>
+        <button type="submit" value="close" class="ctrl-btn" autofocus>Close</button>
       </form>
     </div>
     <figure class="lightbox-figure">
